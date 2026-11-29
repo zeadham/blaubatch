@@ -8,6 +8,7 @@ export default function sitemap() {
     { url: base, priority: 1.0, changeFrequency: 'weekly' },
     { url: `${base}/about`, priority: 0.8, changeFrequency: 'monthly' },
     { url: `${base}/contact`, priority: 0.9, changeFrequency: 'monthly' },
+    { url: `${base}/afroplast`, priority: 0.8, changeFrequency: 'weekly' },
     { url: `${base}/fmpe`, priority: 0.9, changeFrequency: 'monthly' },
     { url: `${base}/fmpp`, priority: 0.9, changeFrequency: 'monthly' },
     { url: `${base}/white-masterbatch`, priority: 0.8, changeFrequency: 'monthly' },

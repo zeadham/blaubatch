@@ -9,6 +9,8 @@ import WhatsApp from '@/components/WhatsApp'
 import CookieConsent from '@/components/CookieConsent'
 import ContactClickTracker from '@/components/ContactClickTracker'
 import GoogleAnalytics from '@/components/GoogleAnalytics'
+import AfroplastStrip from '@/components/AfroplastStrip'
+import { isAfroplastStripActive } from '@/lib/afroplast'
 
 const BASE_URL = 'https://blaubatch.com'
 
@@ -162,6 +164,7 @@ export default async function RootLayout({ children, params }) {
       <body>
         <LocaleProvider lang={lang} dict={isAr ? AR_DICT : null}>
           <a href="#main-content" className="skip-link">{isAr ? 'انتقل إلى المحتوى' : 'Skip to content'}</a>
+          <AfroplastStrip initiallyVisible={isAfroplastStripActive()} />
           <Navbar />
           <main id="main-content">
           {children}

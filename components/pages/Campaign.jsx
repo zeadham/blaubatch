@@ -890,7 +890,7 @@ function LeadFormSection() {
         <motion.div {...inFade(inView, 0.18)} style={{
           background: '#fff', borderRadius: 20, padding: '40px 36px',
           boxShadow: '0 24px 64px rgba(20,27,62,0.09), 0 0 0 1px rgba(20,27,62,0.06)',
-          position: 'sticky', top: 110,
+          position: 'sticky', top: 'calc(110px + var(--strip-h, 0px))',
         }}>
           {submitted ? (
             <div style={{ textAlign: 'center', padding: '48px 0' }}>

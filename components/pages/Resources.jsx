@@ -325,7 +325,7 @@ export default function ResourcesPage() {
       {/* FAQ */}
       <section style={{ background: '#FFFFFF', padding: '88px 48px', borderTop: '1px solid rgba(20,27,62,0.08)' }}>
         <div style={{ maxWidth: 1200, margin: '0 auto', display: 'grid', gridTemplateColumns: '1fr 2fr', gap: 72, alignItems: 'start' }}>
-          <div ref={ref2} style={{ position: 'sticky', top: 88 }}>
+          <div ref={ref2} style={{ position: 'sticky', top: 'calc(88px + var(--strip-h, 0px))' }}>
             <motion.div initial={{ opacity: 0, y: 16 }} animate={inView2 ? { opacity: 1, y: 0 } : {}} transition={{ duration: 0.5 }}
               style={{ display: 'flex', alignItems: 'center', gap: 8, marginBottom: 16 }}
             >
