@@ -31,9 +31,42 @@
   --bg:     #F7F8FC;
   --text:   rgba(20, 27, 62, 0.85);
   --line:   rgba(20, 27, 62, 0.08);
+  --strip-h: 0px; /* height of the event strip above the header; 0 when it isn't shown */
 }
 
 html { scroll-behavior: smooth; }
+
+/* ── AFROPLAST event strip (components/AfroplastStrip.jsx) ─────── */
+/* While the strip is on the page, everything below it moves down by its height. */
+body:has(#afroplast-strip) { --strip-h: 44px; padding-top: var(--strip-h); }
+#afroplast-strip {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 501;
+  height: var(--strip-h);
+  display: flex; align-items: center; justify-content: center;
+  padding: 0 44px;
+  background: #141B3E; color: #fff;
+  font-family: Inter, Cairo, sans-serif; font-size: 13px;
+}
+html[dir="rtl"] #afroplast-strip { font-family: Cairo, Inter, sans-serif; }
+#afroplast-strip-link {
+  display: flex; align-items: center; gap: 0; min-width: 0;
+  color: rgba(255, 255, 255, 0.9); text-decoration: none; white-space: nowrap; overflow: hidden;
+}
+#afroplast-strip strong { color: #fff; font-weight: 700; }
+#afroplast-strip .strip-dot { color: #2B8DD0; margin: 0 14px; }
+#afroplast-strip .strip-cta { color: #fff; font-weight: 700; border-bottom: 2px solid #2B8DD0; padding-bottom: 1px; }
+#afroplast-strip-link:hover .strip-cta { color: #7CC4F0; }
+#afroplast-strip .strip-short { display: none; }
+#afroplast-strip-dismiss {
+  position: absolute; inset-inline-end: 8px; top: 50%; transform: translateY(-50%);
+  width: 32px; height: 32px; border: none; border-radius: 6px;
+  background: transparent; color: rgba(255, 255, 255, 0.7); font-size: 14px; cursor: pointer;
+}
+#afroplast-strip-dismiss:hover { background: rgba(255, 255, 255, 0.1); color: #fff; }
+@media (max-width: 860px) {
+  #afroplast-strip .strip-long { display: none; }
+  #afroplast-strip .strip-short { display: inline; }
+}
 
 /* ── Focus ring — keyboard nav ─────────────────────────────────── */
 :focus-visible {

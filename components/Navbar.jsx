@@ -68,7 +68,7 @@ export default function Navbar() {
   return (
     <>
       <nav style={{
-        position: 'fixed', top: 0, left: 0, right: 0, zIndex: 500,
+        position: 'fixed', top: 'var(--strip-h, 0px)', left: 0, right: 0, zIndex: 500,
         height: 88,
         display: 'flex', alignItems: 'center', justifyContent: 'space-between',
         padding: '0 48px',
@@ -319,7 +319,7 @@ export default function Navbar() {
             exit={{ opacity: 0 }}
             transition={{ duration: 0.2 }}
             style={{
-              position: 'fixed', top: 88, left: 0, right: 0, bottom: 0, zIndex: 499,
+              position: 'fixed', top: 'calc(88px + var(--strip-h, 0px))', left: 0, right: 0, bottom: 0, zIndex: 499,
               background: '#fff', overflowY: 'auto',
             }}
           >
