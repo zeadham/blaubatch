@@ -9,6 +9,8 @@ import WhatsApp from '@/components/WhatsApp'
 import CookieConsent from '@/components/CookieConsent'
 import ContactClickTracker from '@/components/ContactClickTracker'
 import GoogleAnalytics from '@/components/GoogleAnalytics'
+import MetaPixel from '@/components/MetaPixel'
+import LinkedInInsightTag from '@/components/LinkedInInsightTag'
 import AfroplastStrip from '@/components/AfroplastStrip'
 import { isAfroplastStripActive } from '@/lib/afroplast'
 
@@ -177,6 +179,8 @@ export default async function RootLayout({ children, params }) {
         </LocaleProvider>
 
         <GoogleAnalytics />
+        <MetaPixel />
+        <LinkedInInsightTag />
       </body>
     </html>
   )

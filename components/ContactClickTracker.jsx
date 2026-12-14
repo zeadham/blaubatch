@@ -1,7 +1,7 @@
 'use client'
 
 import { useEffect } from 'react'
-import { trackEvent } from '@/lib/analytics'
+import { trackEvent, trackMetaEvent } from '@/lib/analytics'
 
 const COMPANY_WHATSAPP = '201022227723'
 
@@ -23,7 +23,10 @@ export default function ContactClickTracker() {
       const link = e.target.closest?.('a[href]')
       if (!link) return
       const eventName = contactEvent(link.getAttribute('href'))
-      if (eventName) trackEvent(eventName)
+      if (!eventName) return
+      trackEvent(eventName)
+      // Meta counts WhatsApp and phone taps as Contact; email stays in Analytics only, as with Google Ads.
+      if (eventName !== 'email_click') trackMetaEvent('Contact', { content_name: eventName })
     }
     document.addEventListener('click', onClick, true)
     return () => document.removeEventListener('click', onClick, true)
