@@ -7,7 +7,7 @@ export const dynamic = 'force-dynamic'
 
 const baseMetadata = pageMetadata('/afroplast', {
   title: 'Meet Blau Batch at AFROPLAST 2027, Hall 1',
-  description: 'Book a meeting with Blau Batch at AFROPLAST 2027, 9–12 January, Egypt International Exhibition Center, Hall 1. Filler Masterbatch and the Coraplast range.',
+  description: 'Book a meeting with Blau Batch at AFROPLAST 2027, 9–12 January, Egypt International Exhibition Center, Hall 1, Stand 1C3. Filler Masterbatch and the Coraplast range.',
 })
 
 // This is the image WhatsApp, LinkedIn and Facebook show when someone shares the link.
