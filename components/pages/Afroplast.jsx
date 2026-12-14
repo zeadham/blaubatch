@@ -264,6 +264,7 @@ export default function AfroplastPage({ phase = 'pre' }) {
       </a>
     )],
     [t('Hall', 'الصالة'), t('Hall 1', 'صالة ١')],
+    [t('Stand', 'الجناح'), '1C3'],
     ...(AFROPLAST_HOURS ? [[t('Opening hours', 'مواعيد العمل'), isAr ? AFROPLAST_HOURS.ar : AFROPLAST_HOURS.en]] : []),
   ]
 
@@ -277,9 +278,9 @@ export default function AfroplastPage({ phase = 'pre' }) {
         imagePosition="60% center"
         badgeColor={SKY}
         breadcrumb={{ current: 'AFROPLAST 2027' }}
-        tag={t('AFROPLAST 2027 · 9–12 January · Hall 1', 'AFROPLAST 2027 · ٩–١٢ يناير · صالة ١')}
+        tag={t('AFROPLAST 2027 · 9–12 January · Hall 1, Stand 1C3', 'AFROPLAST 2027 · ٩–١٢ يناير · صالة ١، جناح 1C3')}
         title={isPost ? t('Thank you for visiting us', 'شكرًا لزيارتكم') : t('Meet us in', 'قابلنا في')}
-        titleAccent={isPost ? t('in Hall 1.', 'في صالة ١.') : t('Hall 1.', 'صالة ١.')}
+        titleAccent={isPost ? t('in Hall 1.', 'في صالة ١.') : t('Hall 1, Stand\u00A01C3.', 'صالة ١، جناح\u00A01C3.')}
         sub={isPost
           ? t("Missed us? Request a sample or a call, and we'll follow up.", 'فاتتك الزيارة؟ اطلب عينة أو مكالمة وسنتواصل معك.')
           : t(
