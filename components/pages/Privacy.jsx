@@ -9,7 +9,7 @@ const SECTIONS = [
     body: [
       'When you submit a quote request, contact form, or enquiry on this website, we collect the information you provide: your name, company name, email address, phone number, and details about your product requirements.',
       'We may also collect standard server log data (IP address, browser type, pages visited) through our hosting provider (Vercel) for security and performance purposes.',
-      'If you accept cookies, we use Google Analytics to collect usage data such as the pages you visit, your approximate location, your device type, and whether you sent a form or clicked a contact link, and Google Ads conversion tracking to measure which of our ads lead to enquiries.',
+      'If you accept cookies, we use Google Analytics to collect usage data such as the pages you visit, your approximate location, your device type, and whether you sent a form or clicked a contact link, and Google Ads conversion tracking, the Meta Pixel and the LinkedIn Insight Tag to measure which of our ads lead to enquiries.',
     ],
   },
   {
@@ -33,7 +33,7 @@ const SECTIONS = [
     title: 'Cookies',
     body: [
       'Essential: the site remembers your cookie choice in your browser so it does not ask again. This is not used to identify you.',
-      'Analytics and advertising (optional): only if you click Accept, Google Analytics sets cookies (such as _ga) to count visits and understand how the site is used, and Google Ads sets cookies (such as _gcl_au) to measure enquiries from our ads. If you click Decline, neither is loaded. You can change your choice at any time using the Cookie settings link at the bottom of every page.',
+      'Analytics and advertising (optional): only if you click Accept, Google Analytics sets cookies (such as _ga) to count visits and understand how the site is used, and Google Ads (such as _gcl_au), the Meta Pixel (such as _fbp) and the LinkedIn Insight Tag (such as li_fat_id) set cookies to measure enquiries from our ads. If you click Decline, none of them is loaded. You can change your choice at any time using the Cookie settings link at the bottom of every page.',
     ],
   },
   {
@@ -48,7 +48,7 @@ const SECTIONS = [
     body: [
       'Our website is hosted on Vercel. Vercel\'s privacy policy governs how they handle infrastructure-level data (vercel.com/legal/privacy-policy).',
       'We use WhatsApp (Meta) as an optional communication channel. If you initiate a WhatsApp conversation, Meta\'s terms and privacy policy apply to that communication.',
-      'With your consent, we use Google Analytics and Google Ads, provided by Google. Google\'s privacy policy applies to the data it processes (policies.google.com/privacy). We do not embed social media trackers.',
+      'With your consent, we use Google Analytics and Google Ads, provided by Google. Google\'s privacy policy applies to the data it processes (policies.google.com/privacy). We also use the Meta Pixel, provided by Meta, to measure our Facebook and Instagram ads and to show them to people who visited the site. Meta\'s privacy policy applies to the data it processes (facebook.com/privacy/policy). We also use the LinkedIn Insight Tag, provided by LinkedIn, to measure our LinkedIn ads and to show them to people who visited the site. LinkedIn\'s privacy policy applies to the data it processes (linkedin.com/legal/privacy-policy).',
     ],
   },
   {
@@ -73,7 +73,7 @@ export default function PrivacyPage() {
         <div style={{ maxWidth: 860, margin: '0 auto' }}>
           <div style={{ fontFamily: 'Inter, sans-serif', fontSize: 12, fontWeight: 800, letterSpacing: '0.08em', textTransform: 'uppercase', color: '#2B8DD0', border: '1px solid rgba(43,141,208,0.3)', borderRadius: 4, padding: '5px 14px', display: 'inline-block', marginBottom: 20 }}><T>Legal</T></div>
           <h1 style={{ fontFamily: 'Inter, sans-serif', fontSize: 'clamp(28px, 4vw, 48px)', fontWeight: 900, letterSpacing: '-0.02em', color: '#141B3E', marginBottom: 16, lineHeight: 1.1 }}><T>Privacy Policy</T></h1>
-          <p style={{ fontSize: 14, color: 'rgba(20,27,62,0.5)', lineHeight: 1.8 }}><T>Last updated: October 2026 · Blau Batch Trading &amp; Distribution Co.</T></p>
+          <p style={{ fontSize: 14, color: 'rgba(20,27,62,0.5)', lineHeight: 1.8 }}><T>Last updated: December 2026 · Blau Batch Trading &amp; Distribution Co.</T></p>
         </div>
       </section>
 
