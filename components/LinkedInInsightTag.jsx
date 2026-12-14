@@ -1,7 +1,8 @@
 'use client'
 
-import { useEffect, useSyncExternalStore } from 'react'
+import { useEffect, useRef, useSyncExternalStore } from 'react'
 import Script from 'next/script'
+import { usePathname } from 'next/navigation'
 import { CONSENT_EVENT, getConsent } from '@/lib/consent'
 
 // Partner ID from Campaign Manager (account 518850709 → Signals manager → Insight Tag). It is public:
@@ -33,11 +34,28 @@ function subscribeToConsent(onChange) {
 const canLoadTag = () => TAG_HOSTS.includes(window.location.hostname) && getConsent() === 'accepted'
 const neverOnServer = () => false
 
+// The tag records a page view only when its script first loads. Next.js changes pages without a
+// full reload, so later pages in the same visit are sent by hand, or website audiences miss them.
+function useTrackPageChanges(enabled) {
+  const pathname = usePathname()
+  const lastTracked = useRef(null)
+
+  useEffect(() => {
+    if (!enabled) return
+    // The first page is recorded by the script itself when it loads.
+    if (lastTracked.current === null) { lastTracked.current = pathname; return }
+    if (lastTracked.current === pathname) return
+    lastTracked.current = pathname
+    if (typeof window.lintrk === 'function' && getConsent() === 'accepted') window.lintrk('track')
+  }, [enabled, pathname])
+}
+
 // Loads the LinkedIn Insight Tag only after the visitor accepts cookies. The tag has no consent
 // switch, so once loaded it stays on the page; if the visitor later declines we delete its cookies
 // and trackLinkedInConversion() stops sending (it checks consent too). It is gone on the next page load.
 export default function LinkedInInsightTag() {
   const enabled = useSyncExternalStore(subscribeToConsent, canLoadTag, neverOnServer)
+  useTrackPageChanges(enabled)
 
   useEffect(() => subscribeToConsent((e) => {
     if (e.detail !== 'accepted') removeLinkedInCookies()
