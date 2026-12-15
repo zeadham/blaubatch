@@ -29,7 +29,9 @@ export async function generateMetadata({ params }) {
     },
     openGraph: {
       title, description, url, siteName: isAr ? 'بلاو باتش' : 'Blau Batch', type: 'article', publishedTime: article.dateISO, locale: isAr ? 'ar_EG' : 'en_US',
+      images: [{ url: `/og/blog-${article.slug}.png`, width: 1200, height: 630, alt: title }],
     },
+    twitter: { card: 'summary_large_image', title, description, images: [`/og/blog-${article.slug}.png`] },
   }
 }
 

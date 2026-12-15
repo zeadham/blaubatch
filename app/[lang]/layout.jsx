@@ -16,6 +16,9 @@ import { isAfroplastStripActive } from '@/lib/afroplast'
 
 const BASE_URL = 'https://blaubatch.com'
 
+// Share image for social previews. Must be PNG/JPG: LinkedIn rejects SVG.
+const DEFAULT_OG = { url: '/og/blaubatch-default.png', width: 1200, height: 630, alt: 'Blau Batch: Filler Masterbatch made in Egypt, plus the full Coraplast range' }
+
 const baseMetadata = {
   metadataBase: new URL(BASE_URL),
   title: {
@@ -48,11 +51,13 @@ const baseMetadata = {
     siteName: 'Blau Batch',
     title: 'Blau Batch | Masterbatch Manufacturer & Distributor — Egypt & MENA',
     description: 'Blau Batch manufactures Filler Masterbatch and distributes the complete Coraplast range across MENA and Europe. Quote within 24 hours.',
+    images: [DEFAULT_OG],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Blau Batch | Masterbatch Manufacturer & Distributor — Egypt & MENA',
     description: 'Blau Batch manufactures Filler Masterbatch and distributes the complete Coraplast range across MENA and Europe.',
+    images: [DEFAULT_OG.url],
   },
   icons: {
     icon: [
