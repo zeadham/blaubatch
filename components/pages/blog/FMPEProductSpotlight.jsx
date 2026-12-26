@@ -31,9 +31,9 @@ export default function FMPEProductSpotlight() {
 
       <h2><T>Key Grades in the FMPE Series</T></h2>
       <ul>
-        <li><strong><T>FMPE-70</T></strong><T> — 70% CaCO₃ loading on an LLDPE carrier. Ideal for thin-film applications where high dispersion is critical.</T></li>
-        <li><strong><T>FMPE-75</T></strong><T> — 75% loading. Our most versatile grade, balancing cost-reduction with excellent mechanical retention.</T></li>
-        <li><strong><T>FMPE-80</T></strong><T> — 80% loading. Maximum cost efficiency for heavy-duty sacks, tarpaulins, and thicker film applications.</T></li>
+        <li><strong><T>FMPE-81070</T></strong><T> — 70% CaCO₃ loading on an LLDPE carrier. Ideal for thin-film applications where high dispersion is critical.</T></li>
+        <li><strong><T>FMPE-81075</T></strong><T> — 75% loading. Our most versatile grade, balancing cost-reduction with excellent mechanical retention.</T></li>
+        <li><strong><T>FMPE-81080</T></strong><T> — 80% loading. Maximum cost efficiency for heavy-duty sacks, tarpaulins, and thicker film applications.</T></li>
       </ul>
 
       <h2><T>Carrier Resin Matters</T></h2>
