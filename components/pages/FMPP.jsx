@@ -10,9 +10,12 @@ import { T, useLocale } from '@/components/LocaleProvider'
 
 
 const FMPP_PRODUCTS = [
-  { name: 'FMPP-1070', sub: '70% CaCO₃ · Dosage 10–40%', value: 'FMPP-1070 — 70% CaCO₃ PP Filler Masterbatch' },
-  { name: 'FMPP-1075 ★', sub: '75% CaCO₃ · Dosage 10–35%', value: 'FMPP-1075 — 75% CaCO₃ PP Filler Masterbatch' },
-  { name: 'FMPP-1080', sub: '80% CaCO₃ · Dosage 5–25%', value: 'FMPP-1080 — 80% CaCO₃ PP Filler Masterbatch' },
+  { name: 'FMPP-91070', sub: 'PP · 70% CaCO₃', value: 'FMPP-91070 — 70% CaCO₃ PP Filler Masterbatch' },
+  { name: 'FMPP-91075 ★', sub: 'PP · 75% CaCO₃', value: 'FMPP-91075 — 75% CaCO₃ PP Filler Masterbatch' },
+  { name: 'FMPP-91080', sub: 'PP · 80% CaCO₃', value: 'FMPP-91080 — 80% CaCO₃ PP Filler Masterbatch' },
+  { name: 'FMPP-92070', sub: 'PPH · 70% CaCO₃', value: 'FMPP-92070 — 70% CaCO₃ PP Filler Masterbatch' },
+  { name: 'FMPP-92075', sub: 'PPH · 75% CaCO₃', value: 'FMPP-92075 — 75% CaCO₃ PP Filler Masterbatch' },
+  { name: 'FMPP-92080', sub: 'PPH · 80% CaCO₃', value: 'FMPP-92080 — 80% CaCO₃ PP Filler Masterbatch' },
   { name: 'Not sure yet', sub: "We'll recommend the right grade", value: 'Not sure — need recommendation' },
 ]
 
@@ -22,9 +25,12 @@ const FMPP_APPLICATIONS = [
 ]
 
 const GRADES = [
-  { code: 'FMPP-1070', loading: '70%', dosage: '10–40%', mfi: '8–12 g/10min', apps: 'PP blown film, cast film, raffia' },
-  { code: 'FMPP-1075', loading: '75%', dosage: '10–35%', mfi: '8–12 g/10min', apps: 'Raffia, non-woven, BOPP film' },
-  { code: 'FMPP-1080', loading: '80%', dosage: '5–25%',  mfi: '8–12 g/10min', apps: 'High-loading raffia, woven bags, injection' },
+  { code: 'FMPP-91070', carrier: 'PP', loading: '70%' },
+  { code: 'FMPP-91075', carrier: 'PP', loading: '75%' },
+  { code: 'FMPP-91080', carrier: 'PP', loading: '80%' },
+  { code: 'FMPP-92070', carrier: 'PPH', loading: '70%' },
+  { code: 'FMPP-92075', carrier: 'PPH', loading: '75%' },
+  { code: 'FMPP-92080', carrier: 'PPH', loading: '80%' },
 ]
 
 const FEATURES = [
@@ -44,7 +50,7 @@ const DOSAGE_GUIDE = [
   { app: 'Blow Moulding (PP)',         range: '5–15%' },
 ]
 
-const KEY_SPECS = ['Calcium Carbonate (CaCO₃)', 'PP Homopolymer Carrier', '70–80% Loading', '8–12 g/10min MFI', 'Made in Egypt']
+const KEY_SPECS = ['Calcium Carbonate (CaCO₃)', 'PP / PPH Carrier', '70–80% Loading', '8–12 g/10min MFI', 'Made in Egypt']
 
 const FMPP_INDUSTRIES = [
   { image: '/images/industries cards/textiles.png',      name: 'Raffia & Woven Bags',  href: '/industries/textiles',   desc: 'PP tapes, raffia yarns, and woven sacks for cement, fertiliser, and agricultural products. FMPP improves tape stiffness and reduces resin consumption.',                                     tags: ['PP Tapes', 'Raffia Yarn', 'Woven Sacks'] },
@@ -79,7 +85,7 @@ export default function FMPPPage() {
         badgeColor="#D4840A"
         title={isAr ? 'سلسلة FMPP — فيلر ماستر باتش بحامل PP' : 'PP Filler Masterbatch'}
         titleAccent={isAr ? undefined : 'FMPP Series'}
-        sub="CaCO₃-based filler masterbatch on polypropylene carrier — produced at our 6th of October facility. Three grades for raffia, non-woven, BOPP film, and injection moulding."
+        sub="CaCO₃-based filler masterbatch on polypropylene carrier — produced at our 6th of October facility. Six grades for raffia, non-woven, BOPP film, and injection moulding."
         split
         bgImage="/images/heroes/FMPP.webp"
         cta={{
@@ -151,7 +157,7 @@ export default function FMPPPage() {
             >
               <div>
                 <div style={{ fontFamily: 'Inter, sans-serif', fontSize: 12, fontWeight: 800, letterSpacing: '0.08em', textTransform: 'uppercase', color: '#D4840A', border: '1px solid rgba(212,132,10,0.35)', borderRadius: 4, padding: '4px 12px', display: 'inline-block', marginBottom: 8 }}><T>Grade Reference</T></div>
-                <h2 style={{ fontFamily: 'Inter, sans-serif', fontSize: 'clamp(18px, 2vw, 26px)', fontWeight: 900, letterSpacing: '-0.02em', margin: '0 0 6px', color: '#141B3E' }}><T>A Selection of Available Grades</T></h2>
+                <h2 style={{ fontFamily: 'Inter, sans-serif', fontSize: 'clamp(18px, 2vw, 26px)', fontWeight: 900, letterSpacing: '-0.02em', margin: '0 0 6px', color: '#141B3E' }}><T>Our Filler Masterbatch Grades</T></h2>
                 <p style={{ fontFamily: 'Inter, sans-serif', fontSize: 14, color: 'rgba(20,27,62,0.55)', margin: 0, fontWeight: 400 }}><T>Standard range shown — custom CaCO₃ loadings, carrier systems, and application-specific formulations available on request.</T></p>
               </div>
               <motion.div animate={{ rotate: gradesOpen ? 180 : 0 }} transition={{ duration: 0.3 }}>
@@ -173,21 +179,19 @@ export default function FMPPPage() {
                     <p style={{ fontSize: 14, color: 'rgba(20,27,62,0.6)', lineHeight: 1.8, maxWidth: 620, marginBottom: 32 }}><T>The grades below represent our standard PP filler masterbatch range. Additional CaCO₃ loadings, custom carrier systems, and application-specific formulations are available on request. All grades supplied with TDS and CoA. </T><strong style={{ color: '#141B3E' }}><T>Contact us to discuss your specific requirement.</T></strong></p>
 
             <div style={{ background: '#FFFFFF', border: '1px solid rgba(20,27,62,0.08)', borderRadius: 14, overflow: 'hidden', marginBottom: 40 }}>
-              <div style={{ display: 'grid', gridTemplateColumns: '130px 110px 120px 150px 1fr', background: 'rgba(20,27,62,0.03)', borderBottom: '1px solid rgba(20,27,62,0.08)', padding: '12px 20px' }}>
-                {['Grade Code', 'CaCO₃ Loading', 'Dosage Range', 'MFI', 'Applications'].map(h => (
+              <div style={{ display: 'grid', gridTemplateColumns: '1.4fr 1fr 1fr', background: 'rgba(20,27,62,0.03)', borderBottom: '1px solid rgba(20,27,62,0.08)', padding: '12px 20px' }}>
+                {['Grade Code', 'Carrier', 'CaCO₃ Loading'].map(h => (
                   <div key={h} style={{ fontFamily: 'Inter, sans-serif', fontSize: 12, fontWeight: 800, letterSpacing: '0.08em', textTransform: 'uppercase', color: 'rgba(20,27,62,0.35)' }}><T>{h}</T></div>
                 ))}
               </div>
               {GRADES.map((g, i) => (
-                <div key={g.code} style={{ display: 'grid', gridTemplateColumns: '130px 110px 120px 150px 1fr', padding: '14px 20px', borderBottom: i < GRADES.length - 1 ? '1px solid rgba(20,27,62,0.06)' : 'none', transition: 'background 0.15s' }}
+                <div key={g.code} style={{ display: 'grid', gridTemplateColumns: '1.4fr 1fr 1fr', padding: '14px 20px', borderBottom: i < GRADES.length - 1 ? '1px solid rgba(20,27,62,0.06)' : 'none', transition: 'background 0.15s' }}
                   onMouseEnter={e => e.currentTarget.style.background = 'rgba(20,27,62,0.03)'}
                   onMouseLeave={e => e.currentTarget.style.background = 'transparent'}
                 >
                   <div style={{ fontFamily: 'Inter, sans-serif', fontSize: 12, fontWeight: 800, color: '#141B3E' }}><T>{g.code}</T></div>
+                  <div style={{ fontSize: 12, color: 'rgba(20,27,62,0.6)' }}><T>{g.carrier}</T></div>
                   <div style={{ fontFamily: 'Inter, sans-serif', fontSize: 13, fontWeight: 800, color: '#D4840A' }}><T>{g.loading}</T></div>
-                  <div style={{ fontSize: 12, color: 'rgba(20,27,62,0.6)' }}><T>{g.dosage}</T></div>
-                  <div style={{ fontSize: 12, color: 'rgba(20,27,62,0.6)' }}><T>{g.mfi}</T></div>
-                  <div style={{ fontSize: 12, color: 'rgba(20,27,62,0.6)' }}><T>{g.apps}</T></div>
                 </div>
               ))}
             </div>

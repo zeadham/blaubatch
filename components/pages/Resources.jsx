@@ -10,8 +10,8 @@ import { trackLead } from '@/lib/analytics'
 
 
 const DOCS = [
-  { title: 'FMPE Series — Technical Data Sheet', type: 'TDS', desc: 'MFI, ash content, moisture, carrier, packaging, and processing guidelines for FMPE-1070, 1075, 1080.' },
-  { title: 'FMPP Series — Technical Data Sheet', type: 'TDS', desc: 'MFI, ash content, moisture, carrier, packaging, and processing guidelines for FMPP-1070, 1075, 1080.' },
+  { title: 'FMPE Series — Technical Data Sheet', type: 'TDS', desc: 'MFI, ash content, moisture, carrier, packaging, and processing guidelines for FMPE-81070, 81075, 81080.' },
+  { title: 'FMPP Series — Technical Data Sheet', type: 'TDS', desc: 'MFI, ash content, moisture, carrier, packaging, and processing guidelines for FMPP-91070, 91075, 91080.' },
   { title: 'Colour Masterbatch — Product Overview', type: 'Overview', desc: 'Carrier compatibility, colour systems, let-down ratios, ΔE tolerance, and food-contact grade availability.' },
   { title: 'White Masterbatch — Product Overview', type: 'Overview', desc: 'TiO₂-based grades for blown film, injection moulding, and food-contact applications.' },
   { title: 'Black Masterbatch — Product Overview', type: 'Overview', desc: 'Carbon black grades for PE, PP, and PET — covering UV protection, food contact, and high-loading variants.' },
@@ -43,7 +43,7 @@ const FAQS = [
   },
   {
     q: 'What is the difference between FMPE and FMPP Series?',
-    a: 'FMPE uses a polyethylene (LDPE/LLDPE/HDPE) carrier and is designed for PE applications: blown film, cast film, extrusion coating, and injection moulding. FMPP uses a polypropylene (PP homopolymer) carrier and is designed for PP applications: raffia tape, non-woven, BOPP film, and PP injection moulding. Using PE carrier in a PP process (or vice versa) can cause processing issues and is not recommended.'
+    a: 'FMPE uses a polyethylene (LLDPE/LDPE/PE) carrier and is designed for PE applications: blown film, cast film, extrusion coating, and injection moulding. FMPP uses a polypropylene (PP or PPH) carrier and is designed for PP applications: raffia tape, non-woven, BOPP film, and PP injection moulding. Using PE carrier in a PP process (or vice versa) can cause processing issues and is not recommended.'
   },
   {
     q: 'What dosage rate should I start with?',

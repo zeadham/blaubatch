@@ -10,9 +10,18 @@ import { T, useLocale } from '@/components/LocaleProvider'
 
 
 const FMPE_PRODUCTS = [
-  { name: 'FMPE-1070', sub: '70% CaCO₃ · Dosage 10–40%', value: 'FMPE-1070 — 70% CaCO₃ PE Filler Masterbatch' },
-  { name: 'FMPE-1075 ★', sub: '75% CaCO₃ · Dosage 10–35%', value: 'FMPE-1075 — 75% CaCO₃ PE Filler Masterbatch' },
-  { name: 'FMPE-1080', sub: '80% CaCO₃ · Dosage 5–25%', value: 'FMPE-1080 — 80% CaCO₃ PE Filler Masterbatch' },
+  { name: 'FMPE-81070', sub: 'LLDPE · 70% CaCO₃', value: 'FMPE-81070 — 70% CaCO₃ PE Filler Masterbatch' },
+  { name: 'FMPE-81075 ★', sub: 'LLDPE · 75% CaCO₃', value: 'FMPE-81075 — 75% CaCO₃ PE Filler Masterbatch' },
+  { name: 'FMPE-81077', sub: 'LLDPE · 77% CaCO₃', value: 'FMPE-81077 — 77% CaCO₃ PE Filler Masterbatch' },
+  { name: 'FMPE-81080', sub: 'LLDPE · 80% CaCO₃', value: 'FMPE-81080 — 80% CaCO₃ PE Filler Masterbatch' },
+  { name: 'FMPE-82070', sub: 'LDPE · 70% CaCO₃', value: 'FMPE-82070 — 70% CaCO₃ PE Filler Masterbatch' },
+  { name: 'FMPE-82075', sub: 'LDPE · 75% CaCO₃', value: 'FMPE-82075 — 75% CaCO₃ PE Filler Masterbatch' },
+  { name: 'FMPE-82077', sub: 'LDPE · 77% CaCO₃', value: 'FMPE-82077 — 77% CaCO₃ PE Filler Masterbatch' },
+  { name: 'FMPE-82080', sub: 'LDPE · 80% CaCO₃', value: 'FMPE-82080 — 80% CaCO₃ PE Filler Masterbatch' },
+  { name: 'FMPE-83070', sub: 'PE · 70% CaCO₃', value: 'FMPE-83070 — 70% CaCO₃ PE Filler Masterbatch' },
+  { name: 'FMPE-83075', sub: 'PE · 75% CaCO₃', value: 'FMPE-83075 — 75% CaCO₃ PE Filler Masterbatch' },
+  { name: 'FMPE-83077', sub: 'PE · 77% CaCO₃', value: 'FMPE-83077 — 77% CaCO₃ PE Filler Masterbatch' },
+  { name: 'FMPE-83080', sub: 'PE · 80% CaCO₃', value: 'FMPE-83080 — 80% CaCO₃ PE Filler Masterbatch' },
   { name: 'Not sure yet', sub: "We'll recommend the right grade", value: 'Not sure — need recommendation' },
 ]
 
@@ -22,9 +31,18 @@ const FMPE_APPLICATIONS = [
 ]
 
 const GRADES = [
-  { code: 'FMPE-1070', loading: '70%', dosage: '10–40%', mfi: '2–4 g/10min', apps: 'Blown film, bags, agricultural film' },
-  { code: 'FMPE-1075', loading: '75%', dosage: '10–35%', mfi: '2–4 g/10min', apps: 'Blown film, cast film, injection moulding' },
-  { code: 'FMPE-1080', loading: '80%', dosage: '5–25%',  mfi: '2–4 g/10min', apps: 'High-output blown film, extrusion' },
+  { code: 'FMPE-81070', carrier: 'LLDPE', loading: '70%' },
+  { code: 'FMPE-81075', carrier: 'LLDPE', loading: '75%' },
+  { code: 'FMPE-81077', carrier: 'LLDPE', loading: '77%' },
+  { code: 'FMPE-81080', carrier: 'LLDPE', loading: '80%' },
+  { code: 'FMPE-82070', carrier: 'LDPE', loading: '70%' },
+  { code: 'FMPE-82075', carrier: 'LDPE', loading: '75%' },
+  { code: 'FMPE-82077', carrier: 'LDPE', loading: '77%' },
+  { code: 'FMPE-82080', carrier: 'LDPE', loading: '80%' },
+  { code: 'FMPE-83070', carrier: 'PE', loading: '70%' },
+  { code: 'FMPE-83075', carrier: 'PE', loading: '75%' },
+  { code: 'FMPE-83077', carrier: 'PE', loading: '77%' },
+  { code: 'FMPE-83080', carrier: 'PE', loading: '80%' },
 ]
 
 const FEATURES = [
@@ -44,7 +62,7 @@ const DOSAGE_GUIDE = [
   { app: 'Agricultural Film',        range: '10–25%' },
 ]
 
-const KEY_SPECS = ['Calcium Carbonate (CaCO₃)', 'LDPE / LLDPE / HDPE Carrier', '70–80% Loading', '2–4 g/10min MFI', 'Made in Egypt']
+const KEY_SPECS = ['Calcium Carbonate (CaCO₃)', 'LLDPE / LDPE / PE Carrier', '70–80% Loading', '2–4 g/10min MFI', 'Made in Egypt']
 
 const FMPE_INDUSTRIES = [
   { image: '/images/industries cards/packaging.png',     name: 'Packaging & Flexible Film', href: '/industries/packaging',    desc: 'Blown film bags, FFS film, stretch wrap, and general PE packaging. FMPE reduces raw material cost while maintaining tensile strength and seal integrity.',                              tags: ['Blown Film', 'FFS Film', 'Stretch Wrap'] },
@@ -79,7 +97,7 @@ export default function FMPEPage() {
         badgeColor="#D4840A"
         title={isAr ? 'سلسلة FMPE — فيلر ماستر باتش بحامل PE' : 'PE Filler Masterbatch'}
         titleAccent={isAr ? undefined : 'FMPE Series'}
-        sub="CaCO₃-based filler masterbatch on polyethylene carrier — produced at our 6th of October facility. Three grades for blown film, cast film, extrusion, and injection moulding."
+        sub="CaCO₃-based filler masterbatch on polyethylene carrier — produced at our 6th of October facility. Twelve grades for blown film, cast film, extrusion, and injection moulding."
         split
         bgImage="/images/heroes/FMPE.webp"
         cta={{
@@ -151,7 +169,7 @@ export default function FMPEPage() {
             >
               <div>
                 <div style={{ fontFamily: 'Inter, sans-serif', fontSize: 12, fontWeight: 800, letterSpacing: '0.08em', textTransform: 'uppercase', color: '#D4840A', border: '1px solid rgba(212,132,10,0.35)', borderRadius: 4, padding: '4px 12px', display: 'inline-block', marginBottom: 8 }}><T>Grade Reference</T></div>
-                <h2 style={{ fontFamily: 'Inter, sans-serif', fontSize: 'clamp(18px, 2vw, 26px)', fontWeight: 900, letterSpacing: '-0.02em', margin: '0 0 6px', color: '#141B3E' }}><T>A Selection of Available Grades</T></h2>
+                <h2 style={{ fontFamily: 'Inter, sans-serif', fontSize: 'clamp(18px, 2vw, 26px)', fontWeight: 900, letterSpacing: '-0.02em', margin: '0 0 6px', color: '#141B3E' }}><T>Our Filler Masterbatch Grades</T></h2>
                 <p style={{ fontFamily: 'Inter, sans-serif', fontSize: 14, color: 'rgba(20,27,62,0.55)', margin: 0, fontWeight: 400 }}><T>Standard range shown — custom CaCO₃ loadings, carrier systems, and application-specific formulations available on request.</T></p>
               </div>
               <motion.div animate={{ rotate: gradesOpen ? 180 : 0 }} transition={{ duration: 0.3 }}>
@@ -173,21 +191,19 @@ export default function FMPEPage() {
                     <p style={{ fontSize: 14, color: 'rgba(20,27,62,0.6)', lineHeight: 1.8, maxWidth: 620, marginBottom: 32 }}><T>The grades below represent our standard PE filler masterbatch range. Additional CaCO₃ loadings, custom carrier systems, and application-specific formulations are available on request. All grades supplied with TDS and CoA. </T><strong style={{ color: '#141B3E' }}><T>Contact us to discuss your specific requirement.</T></strong></p>
 
             <div style={{ background: '#FFFFFF', border: '1px solid rgba(20,27,62,0.08)', borderRadius: 14, overflow: 'hidden', marginBottom: 40 }}>
-              <div style={{ display: 'grid', gridTemplateColumns: '130px 110px 120px 150px 1fr', background: 'rgba(20,27,62,0.03)', borderBottom: '1px solid rgba(20,27,62,0.08)', padding: '12px 20px' }}>
-                {['Grade Code', 'CaCO₃ Loading', 'Dosage Range', 'MFI', 'Applications'].map(h => (
+              <div style={{ display: 'grid', gridTemplateColumns: '1.4fr 1fr 1fr', background: 'rgba(20,27,62,0.03)', borderBottom: '1px solid rgba(20,27,62,0.08)', padding: '12px 20px' }}>
+                {['Grade Code', 'Carrier', 'CaCO₃ Loading'].map(h => (
                   <div key={h} style={{ fontFamily: 'Inter, sans-serif', fontSize: 12, fontWeight: 800, letterSpacing: '0.08em', textTransform: 'uppercase', color: 'rgba(20,27,62,0.35)' }}><T>{h}</T></div>
                 ))}
               </div>
               {GRADES.map((g, i) => (
-                <div key={g.code} style={{ display: 'grid', gridTemplateColumns: '130px 110px 120px 150px 1fr', padding: '14px 20px', borderBottom: i < GRADES.length - 1 ? '1px solid rgba(20,27,62,0.06)' : 'none', transition: 'background 0.15s' }}
+                <div key={g.code} style={{ display: 'grid', gridTemplateColumns: '1.4fr 1fr 1fr', padding: '14px 20px', borderBottom: i < GRADES.length - 1 ? '1px solid rgba(20,27,62,0.06)' : 'none', transition: 'background 0.15s' }}
                   onMouseEnter={e => e.currentTarget.style.background = 'rgba(20,27,62,0.03)'}
                   onMouseLeave={e => e.currentTarget.style.background = 'transparent'}
                 >
                   <div style={{ fontFamily: 'Inter, sans-serif', fontSize: 12, fontWeight: 800, color: '#141B3E' }}><T>{g.code}</T></div>
+                  <div style={{ fontSize: 12, color: 'rgba(20,27,62,0.6)' }}><T>{g.carrier}</T></div>
                   <div style={{ fontFamily: 'Inter, sans-serif', fontSize: 13, fontWeight: 800, color: '#D4840A' }}><T>{g.loading}</T></div>
-                  <div style={{ fontSize: 12, color: 'rgba(20,27,62,0.6)' }}><T>{g.dosage}</T></div>
-                  <div style={{ fontSize: 12, color: 'rgba(20,27,62,0.6)' }}><T>{g.mfi}</T></div>
-                  <div style={{ fontSize: 12, color: 'rgba(20,27,62,0.6)' }}><T>{g.apps}</T></div>
                 </div>
               ))}
             </div>

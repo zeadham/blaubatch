@@ -300,7 +300,7 @@ export default function QuoteForm({
           <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 16 }}>
             <div>
               <label style={labelStyle}>{t('Grade / Specification', 'الدرجة / المواصفات')} <span style={{ color: 'rgba(20,27,62,0.3)', fontWeight: 400, textTransform: 'none', letterSpacing: 0 }}>{t('(optional)', '(اختياري)')}</span></label>
-              <FocusInput placeholder={t('e.g. FMPE-1080, or describe your need', 'مثال: FMPE-1080، أو صف احتياجك')} value={form.grade} onChange={e => set('grade', e.target.value)} />
+              <FocusInput placeholder={t('e.g. FMPE-81080, or describe your need', 'مثال: FMPE-81080، أو صف احتياجك')} value={form.grade} onChange={e => set('grade', e.target.value)} />
             </div>
             <div>
               <label style={labelStyle}>{t('Application', 'التطبيق')}</label>

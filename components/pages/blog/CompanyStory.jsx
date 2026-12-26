@@ -35,8 +35,8 @@ export default function CompanyStory() {
         <T>We established our manufacturing facility in the 6th of October Industrial Zone, one of Egypt's primary industrial hubs. Our focus from day one was narrow and deliberate: CaCO₃-based filler masterbatch for PE and PP carrier systems.</T>
       </p>
       <ul>
-        <li><strong><T>FMPE Series</T></strong><T> — Four grades on LLDPE and LDPE carriers, 70–80% CaCO₃</T></li>
-        <li><strong><T>FMPP Series</T></strong><T> — Four grades on PP and PPH carriers, 70–80% CaCO₃</T></li>
+        <li><strong><T>FMPE Series</T></strong><T> — Twelve grades on LLDPE, LDPE and PE carriers, 70–80% CaCO₃</T></li>
+        <li><strong><T>FMPP Series</T></strong><T> — Six grades on PP and PPH carriers, 70–80% CaCO₃</T></li>
         <li><strong><T>Custom Formulations (FMPC)</T></strong><T> — Any loading, any carrier blend, minimum 1 MT</T></li>
       </ul>
 

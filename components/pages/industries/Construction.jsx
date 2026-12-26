@@ -26,7 +26,7 @@ const CONFIG = {
   keyPoints: [
     'High-loading black masterbatch (BLACK 31 FF, 60% SRF) — combine with UVS 404 HALS for extra outdoor UV life',
     'Consistent carbon black dispersion batch-to-batch for geomembrane and sheet integrity',
-    'Filler masterbatch (FMPE-1070) reduces HDPE pipe and sheet material cost without wall thickness compromise',
+    'Filler masterbatch (FMPE-81070) reduces HDPE pipe and sheet material cost without wall thickness compromise',
     'Processing aid with antioxidant (PROCESSING AID 707 / 709) for smoother thick-wall extrusion',
     'Colour-coded geotextile grades for layer identification on site — standard BS/RAL colours held in stock',
     'TDS and CoA issued per batch; SVHC and RoHS declarations available for environmental compliance',
@@ -47,7 +47,7 @@ const CONFIG = {
         series: 'FMPE SERIES',
         tag: 'MANUFACTURED',
         name: 'Filler Masterbatch (PE)',
-        desc: '70–80% CaCO₃ in LDPE/HDPE carrier. Reduces material cost in geomembrane, drainage board, and construction film applications without compromising tensile or elongation.',
+        desc: '70–80% CaCO₃ in PE carrier. Reduces material cost in geomembrane, drainage board, and construction film applications without compromising tensile or elongation.',
         href: '/fmpe',
         quote: 'Filler MB PE Series',
       },

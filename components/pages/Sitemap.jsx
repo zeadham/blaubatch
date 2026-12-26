@@ -20,8 +20,8 @@ const SITEMAP = [
     section: 'Products — Manufactured',
     color: '#D4840A',
     pages: [
-      { label: 'FMPE Series — PE Filler Masterbatch', path: '/fmpe', desc: 'CaCO₃ filler MB in LDPE/LLDPE carrier · 70%, 75%, 80%' },
-      { label: 'FMPP Series — PP Filler Masterbatch', path: '/fmpp', desc: 'CaCO₃ filler MB in PP Homopolymer carrier · 70%, 75%, 80%' },
+      { label: 'FMPE Series — PE Filler Masterbatch', path: '/fmpe', desc: 'CaCO₃ filler MB in LLDPE/LDPE/PE carrier · 70%, 75%, 77%, 80%' },
+      { label: 'FMPP Series — PP Filler Masterbatch', path: '/fmpp', desc: 'CaCO₃ filler MB in PP/PPH carrier · 70%, 75%, 80%' },
     ],
   },
   {

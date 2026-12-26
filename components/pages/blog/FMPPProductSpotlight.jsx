@@ -31,9 +31,9 @@ export default function FMPPProductSpotlight() {
 
       <h2><T>Key Grades in the FMPP Series</T></h2>
       <ul>
-        <li><strong><T>FMPP-70</T></strong><T> — 70% CaCO₃ loading on a PP carrier. Designed for raffia and woven sack applications where tape strength is critical.</T></li>
-        <li><strong><T>FMPP-75</T></strong><T> — 75% loading. The workhorse of our PP range. Balancing stiffness with high dispersion.</T></li>
-        <li><strong><T>FMPP-80</T></strong><T> — 80% loading. Maximum cost efficiency for injection-molded parts and heavy-duty industrial items.</T></li>
+        <li><strong><T>FMPP-91070</T></strong><T> — 70% CaCO₃ loading on a PP carrier. Designed for raffia and woven sack applications where tape strength is critical.</T></li>
+        <li><strong><T>FMPP-91075</T></strong><T> — 75% loading. The workhorse of our PP range. Balancing stiffness with high dispersion.</T></li>
+        <li><strong><T>FMPP-91080</T></strong><T> — 80% loading. Maximum cost efficiency for injection-molded parts and heavy-duty industrial items.</T></li>
       </ul>
 
       <h2><T>Beyond Woven Sacks</T></h2>
